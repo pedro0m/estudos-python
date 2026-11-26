@@ -25,8 +25,3 @@ atualizar_estoque(estoque, 'P02', 15)
 
 for codigo, item in estoque.items():
     print(f'Código: {codigo}, Produto: {item[0]}, Preço: R$ {item[1]:.2f}, Quantidade: {item[2]}')'''
-
-def avaliar_candidatos(requisitos, banco_candidatos):
-    
-
-requisitos_vaga = {"Python", "SQL", "Git", "Docker"}
